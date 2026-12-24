@@ -5,21 +5,21 @@
 class Mooncal < Formula
   desc "Vietnamese lunar calendar (Âm lịch) for terminal"
   homepage "https://github.com/minhnhut/mooncal"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/minhnhut/mooncal/releases/download/v0.1.0/mooncal_darwin_amd64.tar.gz"
-      sha256 "56c437b5496a8442efad9869e1c6921027005555285e501a8ced14755980e18f"
+      url "https://github.com/minhnhut/mooncal/releases/download/v0.1.1/mooncal_darwin_amd64.tar.gz"
+      sha256 "cd4c86f0b58870ff02c1c5afd93573606f5f50dd27770751d297dac958b26dda"
 
       define_method(:install) do
         bin.install "mooncal"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/minhnhut/mooncal/releases/download/v0.1.0/mooncal_darwin_arm64.tar.gz"
-      sha256 "ec3f9fffba22494a0b77e6b091ea64d873d615b3a4e0d382c69d1d2cb5138126"
+      url "https://github.com/minhnhut/mooncal/releases/download/v0.1.1/mooncal_darwin_arm64.tar.gz"
+      sha256 "b8697e11e0fa09c0bfa3dbb24e8bd786c66906ce441c86572456c3c843cc0b13"
 
       define_method(:install) do
         bin.install "mooncal"
@@ -29,15 +29,15 @@ class Mooncal < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/minhnhut/mooncal/releases/download/v0.1.0/mooncal_linux_amd64.tar.gz"
-      sha256 "f5128040312e1d3ad64cf435445e1dbcd2d3bcecd193b047e5141c8a9c7c52e5"
+      url "https://github.com/minhnhut/mooncal/releases/download/v0.1.1/mooncal_linux_amd64.tar.gz"
+      sha256 "7596626b1f0bf1320e78c146856f222339d65a8a70a3e7e2297d907b59608018"
       define_method(:install) do
         bin.install "mooncal"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/minhnhut/mooncal/releases/download/v0.1.0/mooncal_linux_arm64.tar.gz"
-      sha256 "e9ec30b2dbbc1fc3f128d785f3a0fecf4fcd784393620de49a5313bb6e0e8041"
+      url "https://github.com/minhnhut/mooncal/releases/download/v0.1.1/mooncal_linux_arm64.tar.gz"
+      sha256 "83355358f57a1d58006f580d935926cd134a347662e63fb074896ae022ca8ee1"
       define_method(:install) do
         bin.install "mooncal"
       end
